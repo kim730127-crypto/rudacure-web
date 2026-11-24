@@ -55,7 +55,6 @@ RCI001 국내 임상 2상 실시기관 6곳은 별도 묶음(3열 두 줄)이다
 | 케이메디허브 | `kmedihub.png` (400px로 축소) | kmedihub.re.kr CI소개 페이지의 공식 CI 내려받기 파일 |
 | 강북삼성병원 | `kbsmc.png` | main.kbsmc.co.kr 헤더 |
 | 용인세브란스병원 | `yish.png` | yi.severance.healthcare 헤더(@2x) |
-| 분당서울대학교병원 | `snubh.png` | snubh.org 헤더 |
 | 고려대학교 구로병원 | `kugh.svg` | guro.kumc.or.kr 헤더 |
 | 전남대학교병원 | `cnuh.jpg` | cnuh.com 헤더 |
 | 순천향대학교 서울병원 | `schmc.png` | schmc.ac.kr 헤더 |

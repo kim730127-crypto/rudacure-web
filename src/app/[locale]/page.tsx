@@ -487,13 +487,12 @@ const PARTNERS: Record<string, Partner[]> = {
 };
 
 /* RCI001 국내 임상 2상 실시기관. 식약처 의약품안전나라 임상시험정보(의뢰자
-   루다큐어, 승인일 2026-09-22)의 실시기관 6곳과 대조했다. 로고는 각 병원
+   루다큐어, 승인일 2026-09-22)의 실시기관과 대조했다. 로고는 각 병원
    공식 홈페이지 헤더 이미지다. PI 이름은 공개 페이지에 올리지 않는다. */
 type Site = { name: string; initials: string; logo: string; w: number; h: number };
 const SITE_LOGOS = {
   kbsmc: { logo: "/images/partners/kbsmc.png", w: 344, h: 50 },
   yish: { logo: "/images/partners/yish.png", w: 588, h: 80 },
-  snubh: { logo: "/images/partners/snubh.png", w: 288, h: 27 },
   kugh: { logo: "/images/partners/kugh.svg", w: 307, h: 138 },
   cnuh: { logo: "/images/partners/cnuh.jpg", w: 198, h: 42 },
   schmc: { logo: "/images/partners/schmc.png", w: 220, h: 36 },
@@ -502,7 +501,6 @@ const CLINICAL_SITES: Record<"ko" | "en", Site[]> = {
   ko: [
     { name: "강북삼성병원", initials: "KBSMC", ...SITE_LOGOS.kbsmc },
     { name: "용인세브란스병원", initials: "YISH", ...SITE_LOGOS.yish },
-    { name: "분당서울대학교병원", initials: "SNUBH", ...SITE_LOGOS.snubh },
     { name: "고려대학교 구로병원", initials: "KUGH", ...SITE_LOGOS.kugh },
     { name: "전남대학교병원", initials: "CNUH", ...SITE_LOGOS.cnuh },
     { name: "순천향대학교 서울병원", initials: "SCHMC", ...SITE_LOGOS.schmc },
@@ -510,7 +508,6 @@ const CLINICAL_SITES: Record<"ko" | "en", Site[]> = {
   en: [
     { name: "Kangbuk Samsung Hospital", initials: "KBSMC", ...SITE_LOGOS.kbsmc },
     { name: "Yongin Severance Hospital", initials: "YISH", ...SITE_LOGOS.yish },
-    { name: "Seoul National University Bundang Hospital", initials: "SNUBH", ...SITE_LOGOS.snubh },
     { name: "Korea University Guro Hospital", initials: "KUGH", ...SITE_LOGOS.kugh },
     { name: "Chonnam National University Hospital", initials: "CNUH", ...SITE_LOGOS.cnuh },
     { name: "Soonchunhyang University Seoul Hospital", initials: "SCHMC", ...SITE_LOGOS.schmc },
@@ -928,9 +925,9 @@ export default async function HomePage({
               }
             />
           </ScrollReveal>
-          {/* 8 partners -> 4 columns, 6 clinical sites -> 3 columns: both
-              fill their rows exactly, so the hairline-gap grid never shows
-              an empty grey cell. */}
+          {/* 8 partners -> 4 columns, 5 clinical sites -> 3 columns with the last cell
+              spanning two, so the hairline-gap grid never shows an empty
+              grey cell. */}
           <div className="lab-cells grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4">
             {partners.map((p, i) => (
               <div key={p.name} className="partner-card lab-cell">
@@ -965,7 +962,7 @@ export default async function HomePage({
             </h3>
             <div className="lab-cells grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3">
               {sites.map((c, i) => (
-                <div key={c.name} className="lab-cell lab-site-cell">
+                <div key={c.name} className={`lab-cell lab-site-cell${i === sites.length - 1 && sites.length % 3 === 2 ? " lg:col-span-2" : ""}`}>
                   <span className="lab-label lab-muted">
                     {String(i + 1).padStart(2, "0")}
                   </span>
