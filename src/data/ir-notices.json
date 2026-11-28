@@ -69,6 +69,52 @@
     "kind": "agm"
   },
   {
+    "id": 38,
+    "kind": "agm",
+    "title": {
+      "ko": "제6기 정기주주총회 개최",
+      "en": "6th Annual General Shareholders' Meeting",
+      "ja": "第6期定時株主総会",
+      "zh": "第6届年度股东大会",
+      "es": "6.ª Junta General Ordinaria de Accionistas",
+      "fr": "6e Assemblée générale annuelle des actionnaires",
+      "ar": "عقد الجمعية العمومية العادية السادسة"
+    },
+    "content": {
+      "ko": "<p><img src=\"/images/ir-notices/agm-fy6.jpg\" alt=\"제6기 정기주주총회 개최\"></p>",
+      "en": "<p><img src=\"/images/ir-notices/agm-fy6.jpg\" alt=\"6th Annual General Shareholders' Meeting\"></p>",
+      "ja": "<p><img src=\"/images/ir-notices/agm-fy6.jpg\" alt=\"第6期定時株主総会\"></p>",
+      "zh": "<p><img src=\"/images/ir-notices/agm-fy6.jpg\" alt=\"第6届年度股东大会\"></p>",
+      "es": "<p><img src=\"/images/ir-notices/agm-fy6.jpg\" alt=\"6.ª Junta General Ordinaria de Accionistas\"></p>",
+      "fr": "<p><img src=\"/images/ir-notices/agm-fy6.jpg\" alt=\"6e Assemblée générale annuelle des actionnaires\"></p>",
+      "ar": "<p><img src=\"/images/ir-notices/agm-fy6.jpg\" alt=\"عقد الجمعية العمومية العادية السادسة\"></p>"
+    },
+    "date": "2024-03-15"
+  },
+  {
+    "id": 49,
+    "kind": "agm",
+    "title": {
+      "ko": "제 5기  정기주주총회 소집",
+      "en": "5th Annual General Shareholders' Meeting convened",
+      "ja": "第5期定時株主総会招集",
+      "zh": "第5届年度股东大会召开",
+      "es": "Convocatoria de la 5.ª Junta General Ordinaria de Accionistas",
+      "fr": "5e Assemblée générale annuelle des actionnaires convoquée",
+      "ar": "عقد الاجتماع العام السنوي الخامس"
+    },
+    "content": {
+      "ko": "<p><img src=\"/images/ir-notices/agm-fy5.jpg\" alt=\"제 5기  정기주주총회 소집\"></p>",
+      "en": "<p><img src=\"/images/ir-notices/agm-fy5.jpg\" alt=\"5th Annual General Shareholders' Meeting convened\"></p>",
+      "ja": "<p><img src=\"/images/ir-notices/agm-fy5.jpg\" alt=\"第5期定時株主総会招集\"></p>",
+      "zh": "<p><img src=\"/images/ir-notices/agm-fy5.jpg\" alt=\"第5届年度股东大会召开\"></p>",
+      "es": "<p><img src=\"/images/ir-notices/agm-fy5.jpg\" alt=\"Convocatoria de la 5.ª Junta General Ordinaria de Accionistas\"></p>",
+      "fr": "<p><img src=\"/images/ir-notices/agm-fy5.jpg\" alt=\"5e Assemblée générale annuelle des actionnaires convoquée\"></p>",
+      "ar": "<p><img src=\"/images/ir-notices/agm-fy5.jpg\" alt=\"عقد الاجتماع العام السنوي الخامس\"></p>"
+    },
+    "date": "2023-03-14"
+  },
+  {
     "id": 202,
     "date": "2022-03-07",
     "title": {
