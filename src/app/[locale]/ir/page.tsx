@@ -3,7 +3,8 @@ import Image from "next/image";
 import { type Locale } from "@/lib/i18n";
 import { localizedAlternates, TRANSLATED_LOCALES } from "@/lib/seo";
 import { BreadcrumbJsonLd } from "@/components/breadcrumb-jsonld";
-import { IrContactLink, DownloadLink } from "@/components/tracked-link";
+import { IrContactLink } from "@/components/tracked-link";
+import irNotices from "@/data/ir-notices.json";
 import { ScrollReveal } from "@/components/scroll-reveal";
 
 /* ── Helper: resolve locale to a data key, defaulting non-ko to "en" ── */
@@ -698,76 +699,80 @@ const TEXT_CONTACT_US: Record<IRLocale, string> = {
   ar: "اتصل بنا",
 };
 
-/* ── IR deck download ──
- * Korean visitors get the Korean deck; every other locale gets the English one.
- * The badge shows the language of the file, not of the page. PDFs live on the
- * ir-deck-v1 GitHub release (same pattern as the magazines) rather than in the
- * repo. To publish a new version, upload a release asset and edit IR_DECKS only. */
-const IR_DECK_BASE =
-  "https://github.com/kim730127-crypto/rudacure-web/releases/download/ir-deck-v1";
-
-const IR_DECKS = {
-  ko: {
-    href: `${IR_DECK_BASE}/RudaCure_IR_Deck_KR_2026-10.pdf`,
-    id: "ir_deck_ko_2026_10",
-    badge: "KR",
-    meta: "PDF · 19쪽 · 2.4MB · 2026년 10월",
-  },
-  en: {
-    href: `${IR_DECK_BASE}/RudaCure_IR_Deck_EN_2026-10.pdf`,
-    id: "ir_deck_en_2026_10",
-    badge: "EN",
-    meta: "PDF · 19 pages · 2.3 MB · Oct 2026",
-  },
-} as const;
-
-function irDeck(locale: IRLocale) {
-  return locale === "ko" ? IR_DECKS.ko : IR_DECKS.en;
-}
-
-const TEXT_DOWNLOAD_DECK: Record<IRLocale, string> = {
-  ko: "IR 자료 다운로드",
-  en: "Download IR Deck",
-  zh: "下载IR资料",
-  ja: "IR資料をダウンロード",
-  es: "Descargar presentacion IR",
-  fr: "Telecharger la presentation IR",
-  ar: "تنزيل عرض المستثمرين",
+/* ── IR notice board (shareholder meeting notices) ── */
+const TEXT_NOTICES_LABEL: Record<IRLocale, string> = {
+  ko: "공지사항",
+  en: "Notices",
+  zh: "公告",
+  ja: "お知らせ",
+  es: "Avisos",
+  fr: "Avis",
+  ar: "الإعلانات",
 };
 
-const TEXT_DECK_LANG: Record<IRLocale, string> = {
-  ko: "국문 자료",
-  en: "English",
-  zh: "英文版",
-  ja: "英語版",
-  es: "En ingles",
-  fr: "En anglais",
-  ar: "باللغة الإنجليزية",
+const TEXT_NOTICES_DESC: Record<IRLocale, string> = {
+  ko: "주주총회 소집과 결과 등 주주께 알리는 공지를 게시합니다.",
+  en: "Shareholder meeting notices and results are posted here.",
+  zh: "此处发布股东大会通知及结果等面向股东的公告。",
+  ja: "株主総会の招集や結果など、株主の皆様へのお知らせを掲載します。",
+  es: "Aquí se publican los avisos y resultados de las juntas de accionistas.",
+  fr: "Les avis et résultats des assemblées d'actionnaires sont publiés ici.",
+  ar: "تُنشر هنا إعلانات ونتائج اجتماعات المساهمين.",
 };
 
-function IrDeckButton({ locale, loc, variant }: { locale: IRLocale; loc: string; variant: "primary" | "outline" }) {
-  const deck = irDeck(locale);
+const TEXT_NOTICE_KIND: Record<"agm" | "egm", Record<IRLocale, string>> = {
+  agm: { ko: "정기주총", en: "AGM", zh: "定期股东大会", ja: "定時総会", es: "JGO", fr: "AGO", ar: "عادية" },
+  egm: { ko: "임시주총", en: "EGM", zh: "临时股东大会", ja: "臨時総会", es: "JGE", fr: "AGE", ar: "غير عادية" },
+};
+
+type IrNotice = {
+  id: number;
+  date: string;
+  kind: "agm" | "egm";
+  title: Record<string, string>;
+  content: Record<string, string>;
+};
+
+function NoticeBoard({ locale }: { locale: IRLocale }) {
+  const notices = (irNotices as IrNotice[])
+    .slice()
+    .sort((a, b) => (a.date < b.date ? 1 : a.date > b.date ? -1 : b.id - a.id));
   return (
-    <DownloadLink
-      kind="ir_deck"
-      id={deck.id}
-      locale={loc}
-      href={deck.href}
-      title={`${label(locale, TEXT_DOWNLOAD_DECK)} (${label(locale, TEXT_DECK_LANG)}, ${deck.meta})`}
-      className={`${variant === "primary" ? "btn-primary" : "btn-outline border"} inline-flex items-center gap-2.5 px-6 py-3 rounded-full font-semibold text-sm`}
-    >
-      <svg aria-hidden="true" className="w-4 h-4 shrink-0" fill="none" stroke="currentColor" strokeWidth={2} viewBox="0 0 24 24">
-        <path strokeLinecap="round" strokeLinejoin="round" d="M12 4v11m0 0l-4-4m4 4l4-4M5 19h14" />
-      </svg>
-      <span>{label(locale, TEXT_DOWNLOAD_DECK)}</span>
-      <span
-        className={`text-[11px] font-bold tracking-wider px-1.5 py-0.5 rounded ${variant === "primary" ? "bg-white/90 text-teal-700" : "bg-teal-600 text-white"}`}
-        aria-hidden="true"
-      >
-        {deck.badge}
-      </span>
-      <span className="sr-only">({label(locale, TEXT_DECK_LANG)}, PDF)</span>
-    </DownloadLink>
+    <section className="py-20 px-6 bg-white" id="notices">
+      <div className="max-w-5xl mx-auto">
+        <ScrollReveal>
+          <p className="section-label mb-4">{label(locale, TEXT_NOTICES_LABEL)}</p>
+          <h2 className="text-3xl font-light mb-3 text-gray-900">
+            IR <em className="italic font-semibold">Notices</em>
+          </h2>
+          <p className="text-gray-600 mb-8">{label(locale, TEXT_NOTICES_DESC)}</p>
+        </ScrollReveal>
+        <ul className="border-t border-gray-900">
+          {notices.map((n) => (
+            <li key={n.id} className="border-b border-gray-200">
+              <details className="group">
+                <summary className="flex cursor-pointer list-none items-baseline gap-4 py-4 [&::-webkit-details-marker]:hidden">
+                  <time dateTime={n.date} className="w-24 shrink-0 text-sm tabular-nums text-gray-500">
+                    {n.date}
+                  </time>
+                  <span className="w-20 shrink-0 text-xs font-semibold text-teal-700">
+                    {TEXT_NOTICE_KIND[n.kind][locale]}
+                  </span>
+                  <span className="flex-1 text-[15px] font-medium text-gray-900 group-open:text-teal-700">
+                    {n.title[locale] ?? n.title.en}
+                  </span>
+                  <span aria-hidden="true" className="text-gray-400 transition-transform group-open:rotate-45">+</span>
+                </summary>
+                <div
+                  className="prose prose-gray max-w-none pb-6 pl-0 sm:pl-[7rem] [&_p]:text-gray-600 [&_p]:leading-relaxed [&_p]:text-[15px] [&_h3]:text-gray-800 [&_h3]:text-base [&_h3]:font-semibold [&_h3]:mt-4 [&_h3]:mb-3 [&_table]:text-[14px] [&_th]:w-28 [&_th]:bg-gray-50 [&_th]:font-medium [&_th]:text-gray-700 [&_td]:text-gray-700"
+                  dangerouslySetInnerHTML={{ __html: n.content[locale] ?? n.content.en }}
+                />
+              </details>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </section>
   );
 }
 
@@ -842,10 +847,6 @@ export default async function IRPage({
             <p className="text-lg text-gray-600 max-w-3xl leading-relaxed">
               {label(locale, TEXT_HEADER_DESC)}
             </p>
-            <div className="mt-8 flex flex-wrap items-center gap-x-4 gap-y-2">
-              <IrDeckButton locale={locale} loc={loc} variant="primary" />
-              <span className="text-xs text-gray-500">{irDeck(locale).meta}</span>
-            </div>
           </div>
           <div className="relative aspect-[4/3] rounded-2xl overflow-hidden shadow-xl">
             <Image
@@ -999,6 +1000,8 @@ export default async function IRPage({
         </div>
       </section>
 
+      <NoticeBoard locale={locale} />
+
       {/* CTA */}
       <section className="py-20 px-6 text-center bg-white">
         <div className="max-w-2xl mx-auto">
@@ -1008,7 +1011,6 @@ export default async function IRPage({
           </blockquote>
           <p className="text-gray-600 mb-8">{label(locale, TEXT_CTA_DESC)}</p>
           <div className="flex items-center justify-center gap-4 flex-wrap">
-            <IrDeckButton locale={locale} loc={loc} variant="outline" />
             <IrContactLink
               href="mailto:js.shin@rudacure.com"
               channel="email"
