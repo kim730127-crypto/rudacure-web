@@ -603,6 +603,7 @@ const PARTNERS = [
   { name: "Multinational Veterinary Pharma", type: "Animal Health" },
   { name: "DT&CRO", type: "Research CRO" },
   { name: "WuXi AppTec", type: "CDMO" },
+  { name: "Pharmaron", type: "CDMO" },
   { name: "Hanmi Fine Chemical", type: "CDMO" },
   { name: "Hallym Univ. Hospital", type: "Clinical Data" },
 ];
