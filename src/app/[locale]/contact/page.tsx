@@ -213,7 +213,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
                 <div className="mt-4 rounded-lg overflow-hidden">
                   <iframe
                     title="Map: Songdo headquarters"
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3166.5!2d126.656!3d37.381!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357b7d5c5e5c5c5d%3A0x0!2z7J247LKc6rSR7Jet7IucIOyXsOyImOq1rCDrr7jrnpjroZwgOQ!5e0!3m2!1sko!2skr!4v1"
+                    src="https://www.google.com/maps?q=%EC%9D%B8%EC%B2%9C%EA%B4%91%EC%97%AD%EC%8B%9C%20%EC%97%B0%EC%88%98%EA%B5%AC%20%EC%86%A1%EB%8F%84%EB%AF%B8%EB%9E%98%EB%A1%9C%209&output=embed&hl=ko"
                     width="100%"
                     height="180"
                     style={{ border: 0 }}
@@ -231,7 +231,7 @@ export default async function ContactPage({ params }: { params: Promise<{ locale
                 <div className="mt-4 rounded-lg overflow-hidden">
                   <iframe
                     title="Map: Seoul office"
-                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3165.5!2d126.882!3d37.478!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x357ca3e5e5e5e5e5%3A0x0!2z7ISc7Jq47IucIOq4iOyynOq1rCDqsIDsgrDrlJTsp4Dthrgx66GcIDE0NQ!5e0!3m2!1sko!2skr!4v1"
+                    src="https://www.google.com/maps?q=%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C%20%EA%B8%88%EC%B2%9C%EA%B5%AC%20%EA%B0%80%EC%82%B0%EB%94%94%EC%A7%80%ED%84%B81%EB%A1%9C%20145&output=embed&hl=ko"
                     width="100%"
                     height="180"
                     style={{ border: 0 }}
