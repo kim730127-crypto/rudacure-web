@@ -497,6 +497,9 @@ const SITE_LOGOS = {
   cnuh: { logo: "/images/partners/cnuh.jpg", w: 198, h: 42 },
   schmc: { logo: "/images/partners/schmc.png", w: 220, h: 36 },
 };
+/* 실시기관은 총 6곳이다. 이 중 1곳은 기관 정책으로 명칭·로고 표기를 제한해
+   목록에는 나머지 5곳만 올린다. */
+const CLINICAL_SITES_TOTAL = 6;
 const CLINICAL_SITES: Record<"ko" | "en", Site[]> = {
   ko: [
     { name: "강북삼성병원", initials: "KBSMC", ...SITE_LOGOS.kbsmc },
@@ -540,6 +543,8 @@ const LAB_LABELS = {
     sitesTag: "Clinical Sites",
     sitesTitle: "RCI001 국내 임상 2상 실시기관",
     sitesRole: "RCI001 국내 임상 2상",
+    sitesNote: "RCI001 국내 임상 2상은 6개 기관에서 수행합니다. 이 중 1개 기관은 기관 자체 정책에 따라 명칭과 로고 표기를 제한하여, 나머지 5개 기관만 표기했습니다.",
+    sitesCount: "개 기관",
     colAsset: "Asset",
     colIndication: "Indication",
     colTarget: "Target / Modality",
@@ -556,6 +561,8 @@ const LAB_LABELS = {
     sitesTag: "Clinical Sites",
     sitesTitle: "RCI001 Korea Phase 2 investigational sites",
     sitesRole: "RCI001 Korea Phase 2",
+    sitesNote: "The RCI001 Korea Phase 2 trial is conducted at 6 sites. One site restricts use of its name and logo under its own policy, so only the other 5 sites are listed.",
+    sitesCount: " sites",
     colAsset: "Asset",
     colIndication: "Indication",
     colTarget: "Target / Modality",
@@ -686,7 +693,7 @@ export default async function HomePage({
     { value: String(pipeline.length), label: L.assets },
     { value: L.leadValue, label: L.lead },
     { value: "3", label: L.areas },
-    { value: String(partners.length + sites.length), label: L.partners },
+    { value: String(partners.length + CLINICAL_SITES_TOTAL), label: L.partners },
   ];
 
   const TOTAL = 5;
@@ -953,7 +960,7 @@ export default async function HomePage({
                 {L.sitesTag}
               </span>
               <span className="lab-label lab-label-i18n lab-muted col-span-6 text-end md:col-span-9">
-                {sites.length} sites
+                {CLINICAL_SITES_TOTAL}{L.sitesCount}
               </span>
             </div>
             <div className="border-t border-[var(--lab-ink)]" />
@@ -985,6 +992,7 @@ export default async function HomePage({
                 </div>
               ))}
             </div>
+            <p className="type-caption mt-4">{L.sitesNote}</p>
           </div>
         </div>
       </section>
