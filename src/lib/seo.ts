@@ -35,7 +35,7 @@ export const TRANSLATED_LOCALES = [
  * URLs redirect to the Korean article and are left out of hreflang and the
  * sitemap, so crawlers never see a translation that does not exist.
  */
-export const KO_ONLY_NEWS_IDS: ReadonlySet<number> = new Set([196]);
+export const KO_ONLY_NEWS_IDS: ReadonlySet<number> = new Set([196, 199]);
 
 /** The CRO page is authored in Korean and English only. */
 export const CRO_LOCALES = ["ko", "en"] as const;

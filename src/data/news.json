@@ -1,5 +1,12 @@
 [
   {
+    "id": 199,
+    "category": "Company",
+    "date": "2026-12-14",
+    "title": "2026 루다큐어 동계 워크숍 하이라이트 영상",
+    "content": "<video controls playsinline preload=\"metadata\" poster=\"/images/news/workshop-2026-12-poster.jpg\" style=\"width:100%;border-radius:0.5rem;margin:1rem 0\" aria-label=\"2026 루다큐어 동계 워크숍 하이라이트 영상\"><source src=\"/videos/news/workshop-2026-12-highlight.mp4\" type=\"video/mp4\">브라우저가 동영상 재생을 지원하지 않습니다.</video>\n\n<p><small>2026 루다큐어 동계 워크숍 하이라이트 (2분 34초)</small></p>\n\n<p>루다큐어 임직원이 12월 10일과 11일 이틀간 2026 동계 워크숍을 열었습니다. 발표, 라운드 테이블, 팀 활동으로 이틀을 채웠고, 평소 마주치기 어려운 팀원끼리 한자리에 모였습니다.</p>\n\n<p>첫째 날에는 팀별 발표가 이어졌습니다. 발표 사이에 열린 라운드 테이블에서는 임직원이 팀 경계 없이 한 테이블에 둘러앉아 이야기를 나눴고, 저녁 애프터 아워에서도 대화가 이어졌습니다.</p>\n\n<p>둘째 날에는 팀 플레이 시간에 테이블마다 퍼즐을 맞추며 힘을 모았습니다. 이어진 시상 순서에서는 장면마다 박수와 환호가 터졌고, 마지막에는 중앙연구소 효능연구팀·신약발굴팀, 연구기획팀, 경영지원실, 임상개발실이 차례로 단체 사진을 남겼습니다.</p>\n\n<p><small>배경음악은 AI 음악 생성 모델 ACE Music(ACE-Step)으로 만들었으며, 박수 효과음은 Mixkit 무료 효과음을 사용했습니다.</small></p>"
+  },
+  {
     "id": 198,
     "category": "Partnership",
     "date": "2026-11-27",
