@@ -37,8 +37,8 @@ const PIPELINE = {
       name: "RCI001AH",
       indication: "Veterinary Dry Eye",
       target: "TRPV1-Rac1 하부 신호 조절제",
-      status: "PoC 완료 / 동물용 임상 준비",
-      progress: 45,
+      status: "임상 2상 상당 PoC 완료 / 허가용 본시험 준비",
+      progress: 80,
       color: "emerald" as const,
       milestone: "2030년 시장 진입 목표",
       description:
@@ -87,8 +87,8 @@ const PIPELINE = {
       name: "RCI001AH",
       indication: "Veterinary Dry Eye",
       target: "TRPV1-Rac1 Downstream Modulator",
-      status: "PoC Complete / Preparing Trials",
-      progress: 45,
+      status: "Phase 2-equivalent PoC Complete / Preparing Pivotal Studies",
+      progress: 80,
       color: "emerald" as const,
       milestone: "Targeting 2030 market entry",
       description:
