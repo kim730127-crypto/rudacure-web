@@ -705,6 +705,11 @@ export default async function HomePage({
       {/* Hero */}
       <section className="ink-hero relative flex min-h-[92svh] items-end overflow-hidden text-[var(--lab-ink)]">
         <InkHero />
+        {(locale === "ko" || locale === "en") && (
+          <div className="intro-layer" aria-hidden="true">
+            <video key={locale} id="intro-film" muted playsInline preload="none" disablePictureInPicture />
+          </div>
+        )}
 
         <div className="lab-container hero-exit relative z-10 w-full pt-36 pb-16 md:pb-20">
           <div className="lab-grid items-end pb-3 animate-hero-blur-in">

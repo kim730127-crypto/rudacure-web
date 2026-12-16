@@ -5,6 +5,7 @@ import { setTimeout as delay } from 'node:timers/promises';
 
 const base = 'https://github.com/kim730127-crypto/rudacure-web/releases/download/brand-films-20261216';
 const files = {
+  "intro-v1.mp4": "8e6c3608cef8564089c2254b1557ca51756a55232ce54e567ad99e5aa6ed6ec2",
   "rudacure-ko-v2.1.mp4": "06c68a6d70e5e06cf663e8904e7eef83b0d57bee3c3f1cb5340c539456598f26",
   "rudacure-en-v2.0.mp4": "769e7aeeda191622dc1681989ce58932c92ab418dce0b16bada24ee173c5d713"
 };

@@ -1518,3 +1518,38 @@ h1, h2, h3 {
     transform: none !important;
   }
 }
+
+/* Muted one-shot behind the hero. The existing canvas is the fallback. */
+.intro-layer {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  opacity: 0;
+  background: var(--rc-surface);
+  transition: opacity 280ms var(--rc-ease);
+}
+.intro-layer:has(video[data-show]) { opacity: 1; }
+.intro-layer video {
+  position: absolute;
+  inset: 0 0 0 auto;
+  width: 67%;
+  height: 100%;
+  object-fit: cover;
+  object-position: 53% 50%;
+}
+.intro-layer::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, white 33%, rgb(255 255 255 / .93) 46%, rgb(255 255 255 / .78) 57%, transparent 76%),
+    linear-gradient(180deg, rgb(255 255 255 / .92) 0%, rgb(255 255 255 / .79) 18%, transparent 34%, transparent 63%, rgb(255 255 255 / .68) 100%);
+}
+@media (max-width: 899px) {
+  .intro-layer video { width: 100%; height: 520px; object-position: 64% 40%; }
+  .intro-layer::after { background: linear-gradient(180deg, rgb(255 255 255 / .9), rgb(255 255 255 / .72) 165px, transparent 258px, white 465px), linear-gradient(90deg, rgb(255 255 255 / .92), rgb(255 255 255 / .83) 53%, transparent 93%); }
+}
+@media (max-width: 639px) {
+  .intro-layer video { height: 435px; object-position: 66% center; }
+  .intro-layer::after { background: linear-gradient(180deg, rgb(255 255 255 / .62) 68px, rgb(255 255 255 / .78) 155px, transparent 250px, rgb(255 255 255 / .82) 350px, white 425px), linear-gradient(90deg, rgb(255 255 255 / .88), rgb(255 255 255 / .65) 52%, transparent 95%); }
+}
+@media (prefers-reduced-motion: reduce) { .intro-layer { transition: none; } }

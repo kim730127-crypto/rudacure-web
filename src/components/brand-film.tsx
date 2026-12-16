@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState } from "react";
+import { HeroIntro } from "./hero-intro";
 import styles from "./brand-film.module.css";
 
 const films = {
@@ -17,6 +18,7 @@ export function BrandFilm({ locale }: { locale: keyof typeof films }) {
   function play() {
     const video = player.current;
     if (!video || !dialog.current) return;
+    document.getElementById('intro-film')?.dispatchEvent(new Event('intro-stop'));
     if (!dialog.current.open) dialog.current.showModal();
     setFailed(false);
     // Assign only after the visitor clicks. Keep native controls if autoplay is denied.
@@ -37,6 +39,8 @@ export function BrandFilm({ locale }: { locale: keyof typeof films }) {
 
   return (
     <>
+      <div className="flex items-center gap-2">
+      <HeroIntro locale={locale} />
       <button type="button" className={styles.trigger} onClick={play} aria-haspopup="dialog">
         <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="12" cy="12" r="11" fill="currentColor" />
@@ -45,6 +49,7 @@ export function BrandFilm({ locale }: { locale: keyof typeof films }) {
         {film.label}
         <span className="num">05:00</span>
       </button>
+      </div>
       <dialog ref={dialog} className={styles.viewer} aria-label={film.title} onClose={stop}
         onClick={(event) => { if (event.target === event.currentTarget) dialog.current?.close(); }}>
         <div className={styles.bar}>

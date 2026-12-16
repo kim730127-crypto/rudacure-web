@@ -45,3 +45,15 @@
 @media (prefers-reduced-motion: reduce) {
   .trigger, .viewer button { transition: none; }
 }
+.toggle {
+  display: grid;
+  place-items: center;
+  height: 44px;
+  width: 44px;
+  border: 1px solid var(--lab-line);
+  border-radius: var(--rc-radius-sm);
+  background: var(--rc-surface);
+  color: var(--rc-accent-deep);
+  cursor: pointer;
+}
+.toggle:is(:hover,:active) { border-color: currentColor; }
