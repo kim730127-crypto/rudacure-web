@@ -1355,7 +1355,7 @@ h1, h2, h3 {
 }
 
 /* ═══ Design preview: Dantora-inspired homepage (2026-11) ════════════════
-   Staging ideas only (ink-in-water hero, pointer photo trail, scroll-scrubbed
+   Staging ideas only (ink-in-water hero, scroll-scrubbed
    rail, sections riding over the previous one), adapted from the public
    description of GetLayers "Dantora". No prompt, code or media from that
    library is used. Colours stay on the --rc-* / --lab-* tokens. */
@@ -1401,43 +1401,6 @@ h1, h2, h3 {
 }
 .lab-btn-ghost-ink:hover {
   border-color: var(--lab-ink);
-}
-
-/* Photo trail */
-.photo-trail {
-  position: absolute;
-  inset: 0;
-  z-index: 5;
-  pointer-events: none;
-  overflow: hidden;
-}
-.photo-trail-frame {
-  position: absolute;
-  width: 168px;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  border-radius: var(--rc-radius-sm);
-  box-shadow: var(--rc-shadow-lg);
-  transform: translate(-50%, -50%) rotate(var(--tilt, 0deg)) scale(0.6);
-  opacity: 0;
-  animation: photo-trail 1100ms var(--rc-ease) forwards;
-}
-@keyframes photo-trail {
-  0% {
-    opacity: 0;
-    transform: translate(-50%, -50%) rotate(var(--tilt, 0deg)) scale(0.6);
-  }
-  18% {
-    opacity: 1;
-    transform: translate(-50%, -50%) rotate(var(--tilt, 0deg)) scale(1);
-  }
-  70% {
-    opacity: 0.9;
-  }
-  100% {
-    opacity: 0;
-    transform: translate(-50%, -38%) rotate(calc(var(--tilt, 0deg) * 1.6)) scale(0.92);
-  }
 }
 
 /* Scroll-scrubbed pipeline rail */
@@ -1551,9 +1514,6 @@ h1, h2, h3 {
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .photo-trail {
-    display: none;
-  }
   .ink-stack > section {
     transform: none !important;
   }

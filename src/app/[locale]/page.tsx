@@ -6,7 +6,7 @@ import { type Locale, getTranslations, toDataLocale } from "@/lib/i18n";
 import { ScrollReveal } from "@/components/scroll-reveal";
 import { StageRail } from "@/components/stage-rail";
 import { InkHero } from "@/components/ink-hero";
-import { PhotoTrail } from "@/components/photo-trail";
+import { BrandFilm } from "@/components/brand-film";
 import { ScrubRail } from "@/components/scrub-rail";
 import { StackSections } from "@/components/stack-sections";
 import { PartnerLogo } from "@/components/partner-logo";
@@ -702,12 +702,9 @@ export default async function HomePage({
     <div className="lab">
       {locale === "ko" && <RecruitPopup />}
 
-      {/* ===== Hero ===== Design preview (2026-11): Dantora-style ink in
-          water. Same 8GFA coordinates as production, now on a light ground
-          with plumes that part around the cursor and a photo trail. */}
+      {/* Hero */}
       <section className="ink-hero relative flex min-h-[92svh] items-end overflow-hidden text-[var(--lab-ink)]">
         <InkHero />
-        <PhotoTrail />
 
         <div className="lab-container hero-exit relative z-10 w-full pt-36 pb-16 md:pb-20">
           <div className="lab-grid items-end pb-3 animate-hero-blur-in">
@@ -719,10 +716,11 @@ export default async function HomePage({
             </span>
           </div>
           <div className="lab-rule-accent lab-rule-draw" />
-          <div className="lab-grid pt-3">
-            <span className="lab-label col-span-12 text-[var(--rc-ink-500)] md:col-span-8">
+          <div className="flex flex-wrap items-center justify-between gap-x-5 gap-y-1 pt-3">
+            <span className="lab-label text-[var(--rc-ink-500)]">
               {pipeline.map((p) => p.id).join(" · ")}
             </span>
+            {(locale === "ko" || locale === "en") && <BrandFilm key={locale} locale={locale} />}
           </div>
 
           <h1

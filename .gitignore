@@ -66,3 +66,7 @@ __pycache__/
 .news-translation-cache.json
 .next-preview/
 .next-clean/
+
+# Localized films are fetched from the versioned release at build time.
+/public/videos/brand/*.mp4
+/public/videos/brand/*.mp4.part
