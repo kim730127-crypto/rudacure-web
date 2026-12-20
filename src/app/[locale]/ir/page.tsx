@@ -34,7 +34,7 @@ const HIGHLIGHTS: Record<
 > = {
   ko: [
     { value: "$94B", label: "글로벌 만성통증 시장", sub: "2030년 전망" },
-    { value: "Phase 2", label: "RCI001 FDA 임상", sub: "안구건조증 (진행 중)" },
+    { value: "Phase 2", label: "RCI001 FDA 임상", sub: "안구건조증 (IND 승인)" },
     { value: "70%", label: "개발 기간 단축", sub: "RuCIA AI 플랫폼" },
     { value: "4", label: "핵심 파이프라인", sub: "RCI001 / RCI001AH / RCI002 / RCI003" },
   ],
@@ -47,7 +47,7 @@ const HIGHLIGHTS: Record<
     {
       value: "Phase 2",
       label: "RCI001 FDA Clinical Trial",
-      sub: "Dry Eye Disease (Ongoing)",
+      sub: "Dry Eye Disease (IND Approved)",
     },
     {
       value: "70%",
@@ -58,7 +58,7 @@ const HIGHLIGHTS: Record<
   ],
   zh: [
     { value: "$94B", label: "全球慢性疼痛市场", sub: "2030年预测" },
-    { value: "Phase 2", label: "RCI001 FDA临床试验", sub: "干眼症（进行中）" },
+    { value: "Phase 2", label: "RCI001 FDA临床试验", sub: "干眼症（IND已获批）" },
     { value: "70%", label: "开发周期缩短", sub: "RuCIA AI平台" },
     { value: "4", label: "核心管线", sub: "RCI001 / RCI001AH / RCI002 / RCI003" },
   ],
@@ -67,7 +67,7 @@ const HIGHLIGHTS: Record<
     {
       value: "Phase 2",
       label: "RCI001 FDA臨床試験",
-      sub: "ドライアイ（進行中）",
+      sub: "ドライアイ（IND承認）",
     },
     { value: "70%", label: "開発期間短縮", sub: "RuCIA AIプラットフォーム" },
     { value: "4", label: "コアパイプライン", sub: "RCI001 / RCI001AH / RCI002 / RCI003" },
@@ -81,7 +81,7 @@ const HIGHLIGHTS: Record<
     {
       value: "Phase 2",
       label: "Ensayo Clinico FDA RCI001",
-      sub: "Ojo Seco (En curso)",
+      sub: "Ojo Seco (IND aprobado)",
     },
     {
       value: "70%",
@@ -103,7 +103,7 @@ const HIGHLIGHTS: Record<
     {
       value: "Phase 2",
       label: "Essai Clinique FDA RCI001",
-      sub: "Secheresse Oculaire (En cours)",
+      sub: "Sécheresse Oculaire (IND approuvé)",
     },
     {
       value: "70%",
@@ -125,7 +125,7 @@ const HIGHLIGHTS: Record<
     {
       value: "Phase 2",
       label: "التجربة السريرية لـ RCI001 لدى FDA",
-      sub: "مرض جفاف العين (جاري)",
+      sub: "مرض جفاف العين (تمت الموافقة على IND)",
     },
     {
       value: "70%",
@@ -142,120 +142,156 @@ const ROADMAP: Record<
 > = {
   ko: [
     {
-      quarter: "Q1 2026",
-      title: "IPO 주관사 선정 및 본격 IPO 돌입",
+      quarter: "Q3 2026",
+      title: "RCI002 CRPS 희귀의약품 지정(ODD) 신청 (FDA 접수 7월)",
+      status: "completed",
+    },
+    {
+      quarter: "Q3 2026",
+      title: "RCI001 국내 임상 2상 승인 (식약처, 9월 22일)",
+      status: "completed",
+    },
+    {
+      quarter: "Q4 2026",
+      title: "RCI001 국내 임상 2상 연구자 개시모임 및 시험기관별 개시 절차 (10월~)",
       status: "active",
     },
     {
-      quarter: "Q2 2026",
-      title: "RCI001 국내 임상 2상 진입",
-      status: "upcoming",
+      quarter: "Q4 2026",
+      title: "RCI001-AH 글로벌 동물의약품 회사 옵션 행사",
+      status: "completed",
     },
-    { quarter: "Q3 2026", title: "RCI002 ODD 지정", status: "upcoming" },
-    { quarter: "Q4 2026", title: "RCI002 글로벌 라이선싱", status: "upcoming" },
   ],
   en: [
     {
-      quarter: "Q1 2026",
-      title: "IPO Underwriter Selection & Full-Scale IPO Launch",
+      quarter: "Q3 2026",
+      title: "RCI002 CRPS Orphan Drug Designation (ODD) request filed (FDA, July)",
+      status: "completed",
+    },
+    {
+      quarter: "Q3 2026",
+      title: "RCI001 Korean Phase 2 approved (MFDS, Sep 22)",
+      status: "completed",
+    },
+    {
+      quarter: "Q4 2026",
+      title: "RCI001 Korean Phase 2 investigator meeting and site start-up (from Oct)",
       status: "active",
     },
     {
-      quarter: "Q2 2026",
-      title: "RCI001 Korea Phase 2 Clinical Trial Entry",
-      status: "upcoming",
-    },
-    { quarter: "Q3 2026", title: "RCI002 ODD Designation", status: "upcoming" },
-    {
       quarter: "Q4 2026",
-      title: "RCI002 Global Licensing",
-      status: "upcoming",
+      title: "RCI001-AH option exercised by a global animal health company",
+      status: "completed",
     },
   ],
   zh: [
     {
-      quarter: "Q1 2026",
-      title: "IPO承销商选定及全面启动IPO",
+      quarter: "Q3 2026",
+      title: "RCI002 CRPS孤儿药认定(ODD)申请（FDA受理，7月）",
+      status: "completed",
+    },
+    {
+      quarter: "Q3 2026",
+      title: "RCI001韩国2期临床获批（MFDS，9月22日）",
+      status: "completed",
+    },
+    {
+      quarter: "Q4 2026",
+      title: "RCI001韩国2期临床研究者会议及各试验机构启动程序（10月起）",
       status: "active",
     },
     {
-      quarter: "Q2 2026",
-      title: "RCI001韩国二期临床试验启动",
-      status: "upcoming",
+      quarter: "Q4 2026",
+      title: "RCI001-AH获全球动物保健公司行使选择权",
+      status: "completed",
     },
-    { quarter: "Q3 2026", title: "RCI002 ODD认定", status: "upcoming" },
-    { quarter: "Q4 2026", title: "RCI002全球授权许可", status: "upcoming" },
   ],
   ja: [
     {
-      quarter: "Q1 2026",
-      title: "IPO主幹事選定及び本格IPO開始",
+      quarter: "Q3 2026",
+      title: "RCI002 CRPS希少疾病用医薬品指定(ODD)申請（FDA受理、7月）",
+      status: "completed",
+    },
+    {
+      quarter: "Q3 2026",
+      title: "RCI001韓国第2相承認（MFDS、9月22日）",
+      status: "completed",
+    },
+    {
+      quarter: "Q4 2026",
+      title: "RCI001韓国第2相の治験責任医師会議と各実施施設の立ち上げ手続き（10月~）",
       status: "active",
     },
     {
-      quarter: "Q2 2026",
-      title: "RCI001韓国第2相臨床試験開始",
-      status: "upcoming",
-    },
-    { quarter: "Q3 2026", title: "RCI002 ODD指定", status: "upcoming" },
-    {
       quarter: "Q4 2026",
-      title: "RCI002グローバルライセンシング",
-      status: "upcoming",
+      title: "RCI001-AHでグローバル動物医薬品会社がオプションを行使",
+      status: "completed",
     },
   ],
   es: [
     {
-      quarter: "Q1 2026",
-      title: "Seleccion de Suscriptor de IPO y Lanzamiento Completo",
+      quarter: "Q3 2026",
+      title: "Solicitud ODD de RCI002 para CRPS presentada (FDA, julio)",
+      status: "completed",
+    },
+    {
+      quarter: "Q3 2026",
+      title: "Fase 2 de RCI001 en Corea aprobada (MFDS, 22 sep.)",
+      status: "completed",
+    },
+    {
+      quarter: "Q4 2026",
+      title: "Reunión de investigadores y puesta en marcha de los centros de la Fase 2 de RCI001 en Corea (desde oct.)",
       status: "active",
     },
     {
-      quarter: "Q2 2026",
-      title: "RCI001 Entrada a Fase 2 en Corea",
-      status: "upcoming",
-    },
-    { quarter: "Q3 2026", title: "RCI002 Designacion ODD", status: "upcoming" },
-    {
       quarter: "Q4 2026",
-      title: "RCI002 Licenciamiento Global",
-      status: "upcoming",
+      title: "Opción de RCI001-AH ejercida por una empresa global de salud animal",
+      status: "completed",
     },
   ],
   fr: [
     {
-      quarter: "Q1 2026",
-      title: "Selection du Souscripteur IPO et Lancement Complet",
+      quarter: "Q3 2026",
+      title: "Demande ODD de RCI002 pour le CRPS déposée (FDA, juillet)",
+      status: "completed",
+    },
+    {
+      quarter: "Q3 2026",
+      title: "Phase 2 de RCI001 en Corée approuvée (MFDS, 22 sept.)",
+      status: "completed",
+    },
+    {
+      quarter: "Q4 2026",
+      title: "Réunion des investigateurs et mise en place des centres pour la phase 2 de RCI001 en Corée (dès oct.)",
       status: "active",
     },
     {
-      quarter: "Q2 2026",
-      title: "RCI001 Entrée en Phase 2 en Corée",
-      status: "upcoming",
-    },
-    { quarter: "Q3 2026", title: "RCI002 Designation ODD", status: "upcoming" },
-    {
       quarter: "Q4 2026",
-      title: "RCI002 Licence Mondiale",
-      status: "upcoming",
+      title: "Option de RCI001-AH exercée par une entreprise mondiale de santé animale",
+      status: "completed",
     },
   ],
   ar: [
     {
-      quarter: "Q1 2026",
-      title: "اختيار ممول الطرح العام الأولي وإطلاقه على نطاق واسع",
+      quarter: "Q3 2026",
+      title: "تقديم طلب تصنيف الدواء اليتيم (ODD) لـ RCI002 لحالة CRPS (FDA، يوليو)",
+      status: "completed",
+    },
+    {
+      quarter: "Q3 2026",
+      title: "الموافقة على المرحلة 2 لـ RCI001 في كوريا (MFDS، 22 سبتمبر)",
+      status: "completed",
+    },
+    {
+      quarter: "Q4 2026",
+      title: "اجتماع الباحثين وإجراءات تهيئة المواقع للمرحلة 2 لـ RCI001 في كوريا (منذ أكتوبر)",
       status: "active",
     },
     {
-      quarter: "Q2 2026",
-      title: "دخول RCI001 في المرحلة 2 من التجارب السريرية في كوريا",
-      status: "upcoming",
-    },
-    { quarter: "Q3 2026", title: "تصنيف ODD لـ RCI002", status: "upcoming" },
-    {
       quarter: "Q4 2026",
-      title: "ترخيص RCI002 عالمياً",
-      status: "upcoming",
+      title: "ممارسة شركة عالمية لصحة الحيوان خيارها بشأن RCI001-AH",
+      status: "completed",
     },
   ],
 };

@@ -20,7 +20,7 @@ export function GET() {
     "## Official pages", "",
     ...links.map(([label, slug]) => `- [${label}](${SITE_URL}/en/${slug}) | [한국어](${SITE_URL}/ko/${slug})`), "",
     "## Clinical trial source", "",
-    "- [RCI001 trial registration: NCT07068958](https://clinicaltrials.gov/study/NCT07068958)", "",
+    "- [RCI001 trial registration: NCT07625124](https://clinicaltrials.gov/study/NCT07625124)", "",
     "Development stages, recruitment and milestones can change. Refer to the dated company announcements and trial registry; trial-plan clearance is not marketing approval. This index does not assert current recruitment status.", "",
     "The website serves ko, en, zh, ja, es, fr and ar editions. The FAQ and CRO pages are authored in Korean and English only.", "",
   ].join("\n");

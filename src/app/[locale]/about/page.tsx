@@ -18,10 +18,16 @@ const TIMELINE: Record<string, TimelineItem[]> = {
       title: "임상 2상 & 글로벌 확장",
       highlight: true,
       description:
-        "RCI001 FDA Phase 2 중간 결과. RuCIA 플랫폼 희귀 감각질환 확장. 일본/유럽 라이선싱.",
+        "RCI001 국내 임상 2상 승인. RCI002 CRPS 희귀의약품 지정 신청. RCI001-AH 옵션 행사.",
       events: [
-        { month: "Q1", text: "Bio China 글로벌 파트너링" },
-        { month: "Q2", text: "IFRS 전환 및 내부통제 구축" },
+        { month: "03월", text: "RCI001 국내 임상 1상 결과보고서 확정" },
+        { month: "04월", text: "RCI001 국내 임상 2상 계획 변경승인 신청" },
+        { month: "06월", text: "BIO USA 2026 참가. 일본 RCI001 점안제 특허 등록" },
+        { month: "07월", text: "RCI002 CRPS 희귀의약품 지정(ODD) 신청 접수 (FDA)" },
+        { month: "08월", text: "RCI002 일본 신규 펩타이드 특허 등록. GDF11 기반 TRPV1 통증 중국 특허 등록" },
+        { month: "09월", text: "식약처 RCI001 국내 임상 2상 승인(22일). ACCP 2026 임상 1상 포스터 발표" },
+        { month: "10월", text: "BIO Japan 2026 파트너링" },
+        { month: "11월", text: "RCI001-AH 글로벌 동물의약품 회사 옵션 행사. RCI001 원료 CDMO Pharmaron 선정" },
       ],
     },
     {
@@ -243,13 +249,16 @@ const TIMELINE: Record<string, TimelineItem[]> = {
       title: "Phase 2 Clinical & Global Expansion",
       highlight: true,
       description:
-        "RCI001 FDA Phase 2 interim results. RuCIA platform expansion into rare sensory diseases. Japan/Europe licensing deals.",
+        "RCI001 Korean Phase 2 approval. RCI002 CRPS Orphan Drug Designation request. RCI001-AH option exercised.",
       events: [
-        { month: "Q1", text: "BioChina global partnership" },
-        {
-          month: "Q2",
-          text: "IFRS conversion & internal control infrastructure",
-        },
+        { month: "Mar", text: "RCI001 Korean Phase 1 clinical study report finalized" },
+        { month: "Apr", text: "RCI001 Korean Phase 2 plan amendment submitted" },
+        { month: "Jun", text: "BIO USA 2026 participation. Japan patent granted for RCI001 ophthalmic solution" },
+        { month: "Jul", text: "FDA received RCI002 CRPS Orphan Drug Designation (ODD) request" },
+        { month: "Aug", text: "RCI002 Japan novel-peptide patent granted. China patent granted for GDF11-based TRPV1 pain" },
+        { month: "Sep", text: "MFDS approved RCI001 Korean Phase 2 (22nd). RCI001 Phase 1 poster at ACCP 2026" },
+        { month: "Oct", text: "BIO Japan 2026 partnering" },
+        { month: "Nov", text: "RCI001-AH option exercised by a global animal health company. Pharmaron selected as RCI001 drug substance CDMO" },
       ],
     },
     {
@@ -494,10 +503,16 @@ const TIMELINE: Record<string, TimelineItem[]> = {
       title: "二期临床与全球扩张",
       highlight: true,
       description:
-        "RCI001 FDA Phase 2中期结果。RuCIA平台拓展至罕见感觉疾病。日本/欧洲授权合作。",
+        "RCI001韩国2期临床获批。提交RCI002 CRPS孤儿药认定申请。RCI001-AH选择权获行使。",
       events: [
-        { month: "Q1", text: "Bio China全球合作" },
-        { month: "Q2", text: "IFRS转换及内部控制构建" },
+        { month: "03月", text: "RCI001韩国1期临床研究报告定稿" },
+        { month: "04月", text: "提交RCI001韩国2期计划变更申请" },
+        { month: "06月", text: "参加BIO USA 2026。RCI001滴眼液日本专利获授权" },
+        { month: "07月", text: "FDA受理RCI002 CRPS孤儿药认定(ODD)申请" },
+        { month: "08月", text: "RCI002新型肽日本专利获授权。基于GDF11的TRPV1疼痛中国专利获授权" },
+        { month: "09月", text: "MFDS批准RCI001韩国2期临床（22日）。在ACCP 2026发表RCI001 1期海报" },
+        { month: "10月", text: "BIO Japan 2026合作洽谈" },
+        { month: "11月", text: "全球动物保健公司对RCI001-AH行使选择权。选定Pharmaron为RCI001原料药CDMO" },
       ],
     },
     {
@@ -690,10 +705,16 @@ const TIMELINE: Record<string, TimelineItem[]> = {
       title: "臨床第2相＆グローバル展開",
       highlight: true,
       description:
-        "RCI001 FDA Phase 2中間結果。RuCIAプラットフォームの希少感覚疾患への拡張。日本/欧州ライセンシング。",
+        "RCI001韓国第2相承認。RCI002のCRPS希少疾病用医薬品指定を申請。RCI001-AHのオプション行使。",
       events: [
-        { month: "Q1", text: "Bio China グローバルパートナーシップ" },
-        { month: "Q2", text: "IFRS移行および内部統制構築" },
+        { month: "03月", text: "RCI001韓国第1相臨床試験報告書を確定" },
+        { month: "04月", text: "RCI001韓国第2相計画の変更承認を申請" },
+        { month: "06月", text: "BIO USA 2026に参加。RCI001点眼液の日本特許登録" },
+        { month: "07月", text: "FDAがRCI002のCRPS希少疾病用医薬品指定(ODD)申請を受理" },
+        { month: "08月", text: "RCI002の新規ペプチド日本特許登録。GDF11に基づくTRPV1疼痛の中国特許登録" },
+        { month: "09月", text: "MFDSがRCI001韓国第2相を承認（22日）。ACCP 2026でRCI001第1相ポスターを発表" },
+        { month: "10月", text: "BIO Japan 2026パートナリング" },
+        { month: "11月", text: "RCI001-AHでグローバル動物医薬品会社がオプションを行使。RCI001原薬のCDMOにPharmaronを選定" },
       ],
     },
     {
@@ -911,13 +932,16 @@ const TIMELINE: Record<string, TimelineItem[]> = {
       title: "Fase 2 Clínica y Expansión Global",
       highlight: true,
       description:
-        "Resultados intermedios de RCI001 FDA Phase 2. Expansión de la plataforma RuCIA a enfermedades sensoriales raras. Acuerdos de licencia en Japón/Europa.",
+        "Aprobación de la Fase 2 de RCI001 en Corea. Solicitud ODD de RCI002 para CRPS. Opción de RCI001-AH ejercida.",
       events: [
-        { month: "Q1", text: "BioChina asociación global" },
-        {
-          month: "Q2",
-          text: "Conversión de IFRS y construcción de controles internos",
-        },
+        { month: "Mar", text: "Informe del estudio clínico de Fase 1 de RCI001 en Corea finalizado" },
+        { month: "Abr", text: "Solicitud de modificación del plan de Fase 2 de RCI001 en Corea" },
+        { month: "Jun", text: "Participación en BIO USA 2026. Patente japonesa concedida para el colirio RCI001" },
+        { month: "Jul", text: "La FDA recibió la solicitud ODD de RCI002 para CRPS" },
+        { month: "Ago", text: "Patente japonesa del péptido novedoso de RCI002. Patente china concedida para dolor TRPV1 basado en GDF11" },
+        { month: "Sep", text: "El MFDS aprobó la Fase 2 de RCI001 en Corea (22). Póster de Fase 1 de RCI001 en ACCP 2026" },
+        { month: "Oct", text: "Partnering en BIO Japan 2026" },
+        { month: "Nov", text: "Opción de RCI001-AH ejercida por una empresa global de salud animal. Pharmaron seleccionada como CDMO del principio activo de RCI001" },
       ],
     },
     {
@@ -1171,13 +1195,16 @@ const TIMELINE: Record<string, TimelineItem[]> = {
       title: "Phase 2 Clinique et Expansion Mondiale",
       highlight: true,
       description:
-        "Résultats intermédiaires de RCI001 FDA Phase 2. Extension de la plateforme RuCIA aux maladies sensorielles rares. Accords de licence au Japon/Europe.",
+        "Approbation de la phase 2 de RCI001 en Corée. Demande ODD de RCI002 pour le CRPS. Option de RCI001-AH exercée.",
       events: [
-        { month: "Q1", text: "Partenariat mondial BioChina" },
-        {
-          month: "Q2",
-          text: "Conversion IFRS et mise en place des contrôles internes",
-        },
+        { month: "Mar", text: "Rapport d'étude clinique de phase 1 de RCI001 en Corée finalisé" },
+        { month: "Avr", text: "Demande de modification du plan de phase 2 de RCI001 en Corée" },
+        { month: "Jun", text: "Participation à BIO USA 2026. Brevet japonais délivré pour le collyre RCI001" },
+        { month: "Juil", text: "La FDA a reçu la demande ODD de RCI002 pour le CRPS" },
+        { month: "Août", text: "Brevet japonais du nouveau peptide de RCI002. Brevet chinois délivré pour la douleur TRPV1 basée sur GDF11" },
+        { month: "Sep", text: "Le MFDS a approuvé la phase 2 de RCI001 en Corée (22). Poster de phase 1 de RCI001 à l'ACCP 2026" },
+        { month: "Oct", text: "Partnering à BIO Japan 2026" },
+        { month: "Nov", text: "Option de RCI001-AH exercée par une entreprise mondiale de santé animale. Pharmaron retenue comme CDMO de la substance active RCI001" },
       ],
     },
     {
@@ -1425,13 +1452,16 @@ const TIMELINE: Record<string, TimelineItem[]> = {
       title: "التوسع السريري والعالمي في المرحلة 2",
       highlight: true,
       description:
-        "نتائج مرحلية لمرحلة 2 من RCI001 لدى FDA. توسيع منصة RuCIA لأمراض الحس النادرة. صفقات ترخيص في اليابان/أوروبا.",
+        "الموافقة على المرحلة 2 لـ RCI001 في كوريا. تقديم طلب تصنيف الدواء اليتيم لـ RCI002 لحالة CRPS. ممارسة الخيار بشأن RCI001-AH.",
       events: [
-        { month: "Q1", text: "شراكة عالمية مع BioChina" },
-        {
-          month: "Q2",
-          text: "التحول إلى معايير IFRS والبنية التحتية للرقابة الداخلية",
-        },
+        { month: "مارس", text: "اعتماد تقرير الدراسة السريرية المرحلة 1 لـ RCI001 في كوريا" },
+        { month: "أبريل", text: "تقديم طلب تعديل خطة المرحلة 2 لـ RCI001 في كوريا" },
+        { month: "يونيو", text: "المشاركة في BIO USA 2026. منح براءة يابانية لقطرة العين RCI001" },
+        { month: "يوليو", text: "تسلّم FDA طلب تصنيف الدواء اليتيم (ODD) لـ RCI002 لحالة CRPS" },
+        { month: "أغسطس", text: "منح براءة يابانية للببتيد الجديد لـ RCI002. منح براءة صينية لتسكين ألم TRPV1 المعتمد على GDF11" },
+        { month: "سبتمبر", text: "وافقت MFDS على المرحلة 2 لـ RCI001 في كوريا (22). عرض ملصق المرحلة 1 لـ RCI001 في ACCP 2026" },
+        { month: "أكتوبر", text: "لقاءات الشراكة في BIO Japan 2026" },
+        { month: "نوفمبر", text: "ممارسة شركة عالمية لصحة الحيوان خيارها بشأن RCI001-AH. اختيار Pharmaron كمصنّع تعاقدي (CDMO) للمادة الفعّالة لـ RCI001" },
       ],
     },
     {

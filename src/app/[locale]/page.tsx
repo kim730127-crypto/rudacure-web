@@ -49,12 +49,12 @@ const PIPELINE = {
       name: "RCI002",
       indication: "Chronic Pain",
       target: "MOR 작용제 · 관절강 국소 투여",
-      status: "Pre-clinical / IND",
+      status: "비임상 / IND 준비",
       progress: 40,
       color: "blue" as const,
-      milestone: "Tox Study 3Q 2026",
+      milestone: "임상 1/2a상 개시 목표 2028년",
       description:
-        "관절강에 국소 투여하는 고역가 MOR 작용제. 전신 노출을 최소화하면서 단회 투여로 장기 지속 통증 완화.",
+        "GDF11 유래 펩타이드 RC-0165. 관절강에 국소 투여해 말초 MOR에 G protein 편향으로 작용하며, 전신 노출을 줄이는 것을 목표로 하며, 단회 투여로 3~7일 진통이 유지되는 것을 랫드 모델에서 확인.",
     },
     {
       id: "RCI003",
@@ -66,7 +66,7 @@ const PIPELINE = {
       color: "violet" as const,
       milestone: "Collabo R&D 2단계 2026",
       description:
-        "AI 신약 플랫폼 기반 건선 표적 단백질 선택적 조절. TRPV1 이온채널 연구 노하우를 피부질환에 적용, 서강대·인제대 컨소시엄 공동연구.",
+        "AI 기반 선별로 확보한 유효물질을 중등도~중증 판상 건선 대상 경구 저분자로 최적화. 신테카바이오·서강대·인제대 산학연 컨소시엄 공동연구.",
     },
   ],
   en: [
@@ -99,12 +99,12 @@ const PIPELINE = {
       name: "RCI002",
       indication: "Chronic Pain",
       target: "MOR Agonist · Intra-articular",
-      status: "Pre-clinical / IND",
+      status: "Pre-clinical / IND preparation",
       progress: 40,
       color: "blue" as const,
-      milestone: "Tox Study 3Q 2026",
+      milestone: "Phase 1/2a start targeted for 2028",
       description:
-        "High-potency MOR agonist delivered by intra-articular injection. Long-lasting relief from a single dose with minimized systemic exposure.",
+        "RC-0165, a GDF11-derived peptide injected into the joint to act on peripheral MOR with G protein bias. A single dose sustained analgesia for 3-7 days in a rat model, and the approach is designed to limit systemic exposure.",
     },
     {
       id: "RCI003",
@@ -116,7 +116,7 @@ const PIPELINE = {
       color: "violet" as const,
       milestone: "Collabo R&D Phase 2 2026",
       description:
-        "AI platform-based selective modulation of psoriasis target proteins, applying TRPV1 ion channel expertise to skin disease. Sogang and Inje University consortium.",
+        "Active compounds from AI-based screening are being optimized as an oral small molecule for moderate-to-severe plaque psoriasis, with the Syntekabio, Sogang University and Inje University consortium.",
     },
   ],
 };
