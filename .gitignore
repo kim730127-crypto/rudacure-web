@@ -70,3 +70,7 @@ __pycache__/
 # Localized films are fetched from the versioned release at build time.
 /public/videos/brand/*.mp4
 /public/videos/brand/*.mp4.part
+
+# Magazine cover fetched from the release at build time.
+/public/magazines/covers/vol18.jpg
+/public/magazines/covers/vol18.jpg.part
