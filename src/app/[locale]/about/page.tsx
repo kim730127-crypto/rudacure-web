@@ -1,3 +1,4 @@
+import { Artwork } from "@/components/artwork";
 import { serializeJsonLd } from "@/lib/schema";
 import { isValidLocale } from "@/lib/i18n";
 import { localizedAlternates, TRANSLATED_LOCALES } from "@/lib/seo";
@@ -1968,6 +1969,8 @@ export default async function AboutPage({
           </p>
         </div>
       </section>
+
+      <Artwork work="life" locale={locale} />
 
       <section className="py-16 px-6 bg-gradient-to-br from-gray-50 via-white to-teal-50/20">
         <div className="max-w-4xl mx-auto">

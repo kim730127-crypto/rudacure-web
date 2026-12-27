@@ -78,3 +78,7 @@ __pycache__/
 # Verified Paperlogy assets prepared for dev and production.
 /public/fonts/paperlogy/*.woff2
 /public/fonts/paperlogy/*.woff2.part
+
+# Reproducible museum open-access images from a pinned release.
+/public/images/art/*.webp
+/public/images/art/*.webp.part

@@ -19,6 +19,13 @@ await prepare('https://raw.githubusercontent.com/Freesentation/paperlogy/8ef35f5
   "Paperlogy-7Bold.woff2": "39daa190bc0ccaa7dfe8bb55716953fc56acdad812da6701a6e31a4a051173af",
   "Paperlogy-8ExtraBold.woff2": "5047db061c39ec5ed5c9d0b71c7aaad4b9547ed15ce48d1cd74090169f132bc0"
 });
+// CC0 images from the Art Institute of Chicago and Cleveland Museum of Art.
+await prepare('https://github.com/kim730127-crypto/rudacure-web/releases/download/museum-art-20261227', 'public/images/art', {
+  "monet-charing-cross.webp": "43bf5ad5edc97fe55d83be74d1243e6e3fce9c9b162fc6f1e295ce43175527e6",
+  "van-gogh-weeping-woman.webp": "807e3fc37b462ebd7bd7910411f2a30b48632e95c0014726640d5ad6b5bd92fb",
+  "hokusai-great-wave.webp": "77fbc9ddd9f892e24cabf013e497988432e6fc4cd1529811f32575c2d8bf8d4c",
+  "monet-agapanthus.webp": "3f50a9b81792367a6d8821d8c95e92e148f5da423c33f374e89d028926055e0e"
+});
 if (process.argv.includes('--fonts-only')) process.exit(0);
 
 await prepare(base, 'public/videos/brand', files);

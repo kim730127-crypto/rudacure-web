@@ -1,3 +1,4 @@
+import { Artwork } from "@/components/artwork";
 import { pipelineSchema, serializeJsonLd } from "@/lib/schema";
 import Link from "next/link";
 import { ProgressBar } from "@/components/progress-bar";
@@ -1447,6 +1448,8 @@ export default async function PipelinePage({
                     </div>
                   </div>
                 </div>
+                {p.name === "RCI001" && <Artwork work="eye" locale={locale} />}
+                {p.name === "RCI002" && <Artwork work="pain" locale={locale} />}
               </div>
             ))}
           </div>

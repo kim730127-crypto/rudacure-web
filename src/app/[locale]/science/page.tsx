@@ -1,3 +1,4 @@
+import { Artwork } from "@/components/artwork";
 import { serializeJsonLd } from "@/lib/schema";
 import Image from "next/image";
 import { ogCard } from "@/lib/og";
@@ -848,15 +849,7 @@ export default async function SciencePage({
               <p className="text-gray-600 leading-relaxed mb-4">{c.beyondP1}</p>
               <p className="text-gray-600 leading-relaxed">{c.beyondP2}</p>
             </div>
-            <div className="relative aspect-square rounded-2xl overflow-hidden shadow-xl">
-              <Image
-                src="/images/science/membrane-md.jpg"
-                alt="Membrane Protein Research"
-                fill
-                className="object-cover"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-white/20 via-transparent to-transparent" />
-            </div>
+            <Artwork work="signal" locale={locale} />
           </div>
         </section>
       </div>
