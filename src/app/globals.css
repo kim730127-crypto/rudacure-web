@@ -1,5 +1,5 @@
 @import "tailwindcss";
-@import "./pretendard-subset.css";
+@import "./paperlogy.css";
 
 /* The site is light-only. Tailwind's default `dark:` variant follows the OS
    setting, which put light text on white surfaces on the contact page for
@@ -82,7 +82,7 @@ html {
      legacy pages, so the utility is pointed at the brand accent (5.1:1). */
   --color-teal-600: var(--rc-accent);
   --color-ink: var(--rc-ink-800);
-  --font-sans: "Pretendard Variable", Pretendard, ui-sans-serif, system-ui,
+  --font-sans: "Paperlogy", ui-sans-serif, system-ui,
     -apple-system, "Segoe UI", sans-serif;
   --font-mono: ui-monospace, "SF Mono", "JetBrains Mono", Menlo, monospace;
 }
@@ -163,7 +163,7 @@ body {
 }
 
 /* Emphasis inside a heading: weight + colour, NEVER synthetic italic.
-   Pretendard ships no italic face, so `<em>` was being obliqued by the
+   Paperlogy ships no italic face, so `<em>` was being obliqued by the
    browser — the main reason Korean headings looked amateurish. Scoped to all
    heading levels, not just the utility classes, because several routes (IR,
    Science, About) mark up their own headings directly. */
@@ -1068,6 +1068,10 @@ h4 em,
   letter-spacing: -0.03em;
 }
 
+.lab-display:lang(ko) {
+  letter-spacing: -0.015em;
+}
+
 .lab-h2 {
   font-size: clamp(2rem, 4.2vw, 3.5rem);
   font-weight: 700;
@@ -1336,6 +1340,11 @@ h4 em,
   background: var(--lab-paper);
   color: var(--lab-ink);
   border-bottom: 1px solid var(--lab-line);
+}
+/* Allow unspaced CJK questions to fit the grid without changing Korean wrapping. */
+.answers-intro:is(:lang(ja), :lang(zh)) {
+  word-break: normal;
+  line-break: strict;
 }
 .answers-intro-button { background: var(--rc-accent-deep); color: var(--lab-paper); }
 .answers-intro-question { color: var(--lab-ink); text-decoration: underline; text-underline-offset: 5px; }

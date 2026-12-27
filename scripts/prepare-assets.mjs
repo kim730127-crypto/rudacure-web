@@ -10,6 +10,17 @@ const files = {
   "rudacure-en-v2.0.mp4": "769e7aeeda191622dc1681989ce58932c92ab418dce0b16bada24ee173c5d713"
 };
 const digest = bytes => createHash('sha256').update(bytes).digest('hex');
+// Official WOFF2 builds, pinned to the upstream revision. See public/fonts/paperlogy/OFL.txt.
+await prepare('https://raw.githubusercontent.com/Freesentation/paperlogy/8ef35f53b318c7ca914c52b1b382b9a8bad07a61/woff2', 'public/fonts/paperlogy', {
+  "Paperlogy-3Light.woff2": "8928201d46a252048ef31ea9c43f808897bbb469c8e1a84d95726fa7195d4d6d",
+  "Paperlogy-4Regular.woff2": "4b2e0fda1132919826d68682f13868f217cc26fafc073c390cfc06ab9073b7ed",
+  "Paperlogy-5Medium.woff2": "83f2ba8b73f385f0732ec7326b3a031b6aa326cbd37fa41a2558dbbe121281b3",
+  "Paperlogy-6SemiBold.woff2": "416702a9fe2215de762cf47ed5b83fbfef65a0cc99a50ab8f26f74e878a0aa16",
+  "Paperlogy-7Bold.woff2": "39daa190bc0ccaa7dfe8bb55716953fc56acdad812da6701a6e31a4a051173af",
+  "Paperlogy-8ExtraBold.woff2": "5047db061c39ec5ed5c9d0b71c7aaad4b9547ed15ce48d1cd74090169f132bc0"
+});
+if (process.argv.includes('--fonts-only')) process.exit(0);
+
 await prepare(base, 'public/videos/brand', files);
 await prepare('https://github.com/kim730127-crypto/rudacure-web/releases/download/magazines-v1', 'public/magazines/covers', {
   "vol18.jpg": "6c4af28d79e9a1c89211be6a49cfababaae7abbff49caa5e2c89695e814bf0ac"

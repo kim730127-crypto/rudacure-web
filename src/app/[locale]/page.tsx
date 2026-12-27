@@ -526,7 +526,7 @@ const CLINICAL_SITES: Record<"ko" | "en", Site[]> = {
      - laboratory-skincare       : paper/ink palette, 1px hairline grid,
        no shadows or rounded corners, annotation label on the figure.
    Adapted to the RudaCure tokens: the brand teal replaces cobalt as the one
-   accent, Pretendard stays the only face (no new font licences), and Hangul
+   accent, Paperlogy is the primary face, and Hangul
    gets its own tracking/leading instead of the Latin -0.04em / 0.84 values.
    Every number on this page comes from the data arrays above or from an
    existing i18n string. Nothing new is claimed. */

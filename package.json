@@ -3,8 +3,8 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "node scripts/prepare-films.mjs && next build",
+    "dev": "node scripts/prepare-assets.mjs --fonts-only && next dev",
+    "build": "node scripts/prepare-assets.mjs && next build",
     "start": "next start",
     "lint": "eslint",
     "notify-search": "node scripts/notify-search-engines.mjs",

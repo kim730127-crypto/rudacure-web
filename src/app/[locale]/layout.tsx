@@ -16,7 +16,7 @@ import "../globals.css";
 // and Arabic page was then served with. Every reachable route is locale-
 // prefixed by middleware, so this segment is the true root.
 
-// Arabic webfont (the Latin/Hangul face, Pretendard, is self-hosted and loaded
+// Arabic webfont (the Latin/Hangul face, Paperlogy, is self-hosted and loaded
 // from globals.css). Exposed as a CSS variable and applied to RTL content via
 // `:lang(ar)`.
 const notoArabic = Noto_Sans_Arabic({

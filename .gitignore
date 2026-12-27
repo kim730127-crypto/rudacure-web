@@ -74,3 +74,7 @@ __pycache__/
 # Magazine cover fetched from the release at build time.
 /public/magazines/covers/vol18.jpg
 /public/magazines/covers/vol18.jpg.part
+
+# Verified Paperlogy assets prepared for dev and production.
+/public/fonts/paperlogy/*.woff2
+/public/fonts/paperlogy/*.woff2.part

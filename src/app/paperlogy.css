@@ -1,0 +1,48 @@
+/* Official Paperlogy web fonts. See /fonts/paperlogy/OFL.txt. */
+@font-face {
+  font-family: "Paperlogy";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/fonts/paperlogy/Paperlogy-3Light.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Paperlogy";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/paperlogy/Paperlogy-4Regular.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Paperlogy";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/paperlogy/Paperlogy-5Medium.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Paperlogy";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/paperlogy/Paperlogy-6SemiBold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Paperlogy";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/paperlogy/Paperlogy-7Bold.woff2") format("woff2");
+}
+
+@font-face {
+  font-family: "Paperlogy";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/fonts/paperlogy/Paperlogy-8ExtraBold.woff2") format("woff2");
+}
