@@ -273,7 +273,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "GDF11 유래 11개 아미노산 합성 펩타이드 RC-0165를 관절강에 직접 투여해 말초 MOR에 작용합니다. 세포 시험에서 MOR의 G protein 경로는 활성화하고 β-arrestin2 경로는 거의 활성화하지 않는 편향 작용을 확인했습니다. 전신 노출을 줄이는 국소 진통 전략이며, CRPS는 FDA 희귀의약품 지정(ODD)을 신청했습니다.",
       status:
         "비임상 / IND 준비 (CRPS ODD 신청 접수)",
-      progress: 40,
+      progress: 27,
       color: "blue",
       milestones: [
         "비임상 효력시험 완료",
@@ -416,7 +416,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "RC-0165, an 11-amino-acid synthetic peptide derived from GDF11, is injected directly into the joint to act on peripheral MOR. In cell assays it activates the MOR G protein pathway while barely engaging the β-arrestin2 pathway. A local analgesic strategy designed to limit systemic exposure; an FDA Orphan Drug Designation (ODD) request has been filed for CRPS.",
       status:
         "Pre-clinical / IND Preparation (CRPS ODD request filed)",
-      progress: 40,
+      progress: 27,
       color: "blue",
       milestones: [
         "Pre-clinical Efficacy Studies Complete",
@@ -557,7 +557,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "源自GDF11的11个氨基酸合成肽RC-0165直接注入关节腔，作用于外周MOR。细胞试验证实其激活MOR的G蛋白通路，而几乎不激活β-arrestin2通路。该局部镇痛策略旨在降低全身暴露；针对CRPS已提交FDA孤儿药认定(ODD)申请。",
       status:
         "临床前 / IND准备（已提交CRPS ODD申请）",
-      progress: 40,
+      progress: 27,
       color: "blue",
       milestones: [
         "临床前药效试验完成",
@@ -698,7 +698,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "GDF11由来の11アミノ酸合成ペプチドRC-0165を関節腔へ直接投与し、末梢MORに作用させます。細胞試験でMORのGタンパク質経路を活性化し、β-arrestin2経路はほとんど活性化しないバイアス作用を確認しました。全身曝露を抑える局所鎮痛戦略で、CRPSについてはFDA希少疾病用医薬品指定(ODD)を申請しました。",
       status:
         "非臨床 / IND準備（CRPS ODD申請受理）",
-      progress: 40,
+      progress: 27,
       color: "blue",
       milestones: [
         "前臨床有効性試験完了",
@@ -839,7 +839,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "RC-0165, un péptido sintético de 11 aminoácidos derivado de GDF11, se inyecta directamente en la articulación para actuar sobre el MOR periférico. En ensayos celulares activa la vía de la proteína G del MOR y apenas activa la vía de β-arrestina2. Es una estrategia analgésica local pensada para limitar la exposición sistémica; para el CRPS se ha solicitado la designación de medicamento huérfano (ODD) de la FDA.",
       status:
         "Preclínica / Preparación de IND (solicitud ODD para CRPS presentada)",
-      progress: 40,
+      progress: 27,
       color: "blue",
       milestones: [
         "Estudios de Eficacia Preclínica Completados",
@@ -980,7 +980,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "RC-0165, un peptide synthétique de 11 acides aminés dérivé de GDF11, est injecté directement dans l'articulation pour agir sur le MOR périphérique. Dans les essais cellulaires, il active la voie de la protéine G du MOR et n'active quasiment pas la voie de la β-arrestine2. Stratégie analgésique locale visant à limiter l'exposition systémique ; une demande de désignation de médicament orphelin (ODD) de la FDA a été déposée pour le CRPS.",
       status:
         "Préclinique / Préparation de l'IND (demande ODD CRPS déposée)",
-      progress: 40,
+      progress: 27,
       color: "blue",
       milestones: [
         "Études d'Efficacité Précliniques Terminées",
@@ -1123,7 +1123,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "يُحقن الببتيد الاصطناعي RC-0165 المشتق من GDF11 والمكوّن من 11 حمضًا أمينيًا مباشرةً داخل المفصل ليعمل على مستقبل MOR الطرفي. أظهرت الاختبارات الخلوية أنه ينشّط مسار بروتين G لمستقبل MOR ولا ينشّط مسار β-arrestin2 إلا بصورة ضئيلة. وهي استراتيجية مسكّنة موضعية تهدف إلى الحد من التعرض الجهازي، وقد قُدّم طلب تصنيف الدواء اليتيم (ODD) لدى FDA لحالة CRPS.",
       status:
         "ما قبل السريرية / التحضير لطلب IND (تم تقديم طلب ODD لحالة CRPS)",
-      progress: 40,
+      progress: 27,
       color: "blue",
       milestones: [
         "اكتمال دراسات الفعالية ما قبل السريرية",
