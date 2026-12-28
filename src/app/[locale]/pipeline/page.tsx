@@ -305,7 +305,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "AI 기반 선별로 확보한 유효물질을 경구 저분자 건선 치료제로 최적화합니다. 목표 제품은 중등도~중증 판상 건선 환자가 하루 한 번 복용하는 경구제입니다.",
       status:
         "유효물질 확보 / 선도물질 도출",
-      progress: 15,
+      progress: 12,
       color: "violet",
       milestones: [
         "신테카바이오·서강대·인제대 산학연 컨소시엄 예비연구(2025.05~12): AI 선별로 유효물질 확보",
@@ -333,7 +333,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "AAV9 벡터로 펩타이드를 척수강내에 1회 전달해 지속 발현시키는 기술을 TRPV4 기능획득 변이 유전성 신경병(CMT2C)으로 확장하는 탐색 과제입니다. 전신 투여가 아닌 척수강내 국소 유전자 전달을 전략으로 합니다.",
       status:
         "탐색 (시험 설계 단계)",
-      progress: 25,
+      progress: 8,
       color: "teal",
       milestones: [
         "골관절염 랫드 모델에서 AAV9 척수강내 1회 투여 후 장기간 진통 확인 (전달 기술 근거)",
@@ -448,7 +448,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "Active compounds identified through AI-based screening are being optimized into an oral small-molecule psoriasis therapy. The target product is a once-daily oral drug for moderate-to-severe plaque psoriasis.",
       status:
         "Active compounds secured / Lead identification",
-      progress: 15,
+      progress: 12,
       color: "violet",
       milestones: [
         "Preliminary study with the Syntekabio, Sogang University and Inje University consortium (May-Dec 2025): active compounds identified by AI screening",
@@ -476,7 +476,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "An exploratory programme extending our AAV9 technology, which delivers a peptide intrathecally in a single dose for sustained expression, to hereditary neuropathy caused by TRPV4 gain-of-function variants (CMT2C). The strategy is local intrathecal gene delivery rather than systemic dosing.",
       status:
         "Exploratory (study design stage)",
-      progress: 25,
+      progress: 8,
       color: "teal",
       milestones: [
         "Long-lasting analgesia after a single intrathecal AAV9 dose in a rat osteoarthritis model (delivery-technology evidence)",
@@ -589,7 +589,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "通过AI筛选获得的活性化合物正被优化为口服小分子银屑病治疗药物。目标产品为中重度斑块状银屑病患者每日一次服用的口服制剂。",
       status:
         "已获得活性化合物 / 先导化合物开发",
-      progress: 15,
+      progress: 12,
       color: "violet",
       milestones: [
         "与Syntekabio、西江大学、仁济大学产学研联合体开展预备研究（2025.05~12）：通过AI筛选获得活性化合物",
@@ -617,7 +617,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "这是一个探索性项目，将AAV9载体经鞘内单次递送肽并持续表达的技术，拓展至TRPV4功能获得性突变所致遗传性神经病(CMT2C)。策略为鞘内局部基因递送，而非全身给药。",
       status:
         "探索阶段（试验设计）",
-      progress: 25,
+      progress: 8,
       color: "teal",
       milestones: [
         "骨关节炎大鼠模型中AAV9鞘内单次给药后长期镇痛（递送技术依据）",
@@ -730,7 +730,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "AIスクリーニングで確保した活性化合物を、経口低分子の乾癬治療薬へ最適化しています。目標製品は、中等症から重症の尋常性乾癬の患者さんが1日1回服用する経口剤です。",
       status:
         "活性化合物を確保 / リード化合物の創出",
-      progress: 15,
+      progress: 12,
       color: "violet",
       milestones: [
         "シンテカバイオ・西江大学・仁済大学の産学研コンソーシアムによる予備研究（2025.05~12）：AIスクリーニングで活性化合物を確保",
@@ -758,7 +758,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "AAV9ベクターでペプチドを髄腔内に1回送達して持続発現させる技術を、TRPV4機能獲得変異による遺伝性ニューロパチー(CMT2C)へ広げる探索課題です。全身投与ではなく髄腔内への局所遺伝子送達を戦略とします。",
       status:
         "探索（試験設計段階）",
-      progress: 25,
+      progress: 8,
       color: "teal",
       milestones: [
         "変形性関節症ラットモデルでAAV9髄腔内単回投与後の長期鎮痛を確認（送達技術の根拠）",
@@ -871,7 +871,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "Los compuestos activos obtenidos mediante cribado basado en IA se están optimizando como terapia oral de molécula pequeña para la psoriasis. El producto objetivo es un fármaco oral de una toma diaria para la psoriasis en placas de moderada a grave.",
       status:
         "Compuestos activos obtenidos / Identificación de compuesto líder",
-      progress: 15,
+      progress: 12,
       color: "violet",
       milestones: [
         "Estudio preliminar con el consorcio de Syntekabio, la Universidad de Sogang y la Universidad de Inje (may.-dic. 2025): compuestos activos identificados mediante cribado con IA",
@@ -899,7 +899,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "Programa exploratorio que extiende nuestra tecnología AAV9, que administra un péptido por vía intratecal en una sola dosis para su expresión sostenida, a la neuropatía hereditaria causada por variantes de ganancia de función de TRPV4 (CMT2C). La estrategia es la administración génica local intratecal y no la sistémica.",
       status:
         "Exploratorio (fase de diseño de estudios)",
-      progress: 25,
+      progress: 8,
       color: "teal",
       milestones: [
         "Analgesia prolongada tras una dosis intratecal única de AAV9 en un modelo de osteoartritis en rata (evidencia de la tecnología de administración)",
@@ -1012,7 +1012,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "Les composés actifs identifiés par criblage assisté par IA sont optimisés en un traitement oral à petite molécule contre le psoriasis. Le produit visé est un médicament oral à prise quotidienne unique pour le psoriasis en plaques modéré à sévère.",
       status:
         "Composés actifs obtenus / Identification du composé de tête",
-      progress: 15,
+      progress: 12,
       color: "violet",
       milestones: [
         "Étude préliminaire avec le consortium Syntekabio, Université de Sogang et Université d'Inje (mai-déc. 2025) : composés actifs identifiés par criblage IA",
@@ -1040,7 +1040,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "Programme exploratoire qui étend notre technologie AAV9, délivrant un peptide par voie intrathécale en une seule dose pour une expression prolongée, à la neuropathie héréditaire causée par des variants à gain de fonction de TRPV4 (CMT2C). La stratégie repose sur une délivrance génique locale intrathécale plutôt que systémique.",
       status:
         "Exploratoire (phase de conception des études)",
-      progress: 25,
+      progress: 8,
       color: "teal",
       milestones: [
         "Analgésie durable après une dose intrathécale unique d'AAV9 dans un modèle d'arthrose chez le rat (preuve de la technologie de délivrance)",
@@ -1155,7 +1155,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "يجري تحسين المركبات الفعّالة التي تم الحصول عليها عبر الفرز المعتمد على الذكاء الاصطناعي لتصبح علاجًا فمويًا صغير الجزيء للصدفية. المنتج المستهدف دواء فموي يُؤخذ مرة واحدة يوميًا لمرضى الصدفية اللويحية المتوسطة إلى الشديدة.",
       status:
         "تأمين مركبات فعّالة / تحديد المركب الرائد",
-      progress: 15,
+      progress: 12,
       color: "violet",
       milestones: [
         "دراسة تمهيدية مع اتحاد Syntekabio وجامعة Sogang وجامعة Inje (مايو-ديسمبر 2025): تحديد مركبات فعّالة بالفرز بالذكاء الاصطناعي",
@@ -1183,7 +1183,7 @@ const PIPELINE: Record<string, PipelineItem[]> = {
         "برنامج استكشافي يوسّع تقنية AAV9 لدينا، التي توصل ببتيدًا داخل القراب بجرعة واحدة لتعبير مستمر، إلى الاعتلال العصبي الوراثي الناتج عن متغيرات اكتساب الوظيفة في TRPV4 (CMT2C). الاستراتيجية هي التوصيل الجيني الموضعي داخل القراب وليس الإعطاء الجهازي.",
       status:
         "استكشافي (مرحلة تصميم الدراسات)",
-      progress: 25,
+      progress: 8,
       color: "teal",
       milestones: [
         "تسكين طويل الأمد بعد جرعة واحدة من AAV9 داخل القراب في نموذج الفصال العظمي لدى الجرذان (دليل على تقنية التوصيل)",
@@ -1293,25 +1293,30 @@ export default async function PipelinePage({
         <section className="px-6 pb-16">
           <div className="max-w-5xl mx-auto">
             <div className="liquid-glass p-6 overflow-x-auto">
-              <div className="flex items-center min-w-[600px]">
+              {/* The header starts where the bars start (name column w-20 + gap-3),
+                  so each column covers the same seventh of the bar track.
+                  Below lg seven columns do not fit; the bar labels and the
+                  stage rails in the cards below carry the stage there. */}
+              <div
+                className="hidden items-center ps-[92px] lg:grid"
+                style={{ gridTemplateColumns: `repeat(${stages.length}, minmax(0, 1fr))` }}
+              >
                 {stages.map((stage, i) => (
-                  <div key={stage} className="flex-1 flex items-center">
-                    <div className="text-center flex-1">
-                      <div className="text-xs text-gray-600 uppercase tracking-wider font-medium">
-                        {stage}
-                      </div>
-                    </div>
-                    {i < stages.length - 1 && (
-                      <div className="w-px h-4 bg-gray-200" />
-                    )}
+                  <div
+                    key={stage}
+                    className={`text-center text-xs font-medium uppercase tracking-wider text-gray-600 ${
+                      i < stages.length - 1 ? "border-e border-gray-200" : ""
+                    }`}
+                  >
+                    {stage}
                   </div>
                 ))}
               </div>
               {/* Pipeline bars */}
-              <div className="mt-6 space-y-3">
+              <div className="space-y-3 lg:mt-6">
                 {pipeline.map((p, i) => (
                   <div key={p.name} className="flex items-center gap-3">
-                    <span className="text-sm font-mono font-semibold text-gray-700 w-20">
+                    <span className="w-20 shrink-0 text-sm font-mono font-semibold text-gray-700">
                       {p.name}
                     </span>
                     <div className="relative min-w-0 flex-1 overflow-hidden rounded-2xl bg-gray-100">
