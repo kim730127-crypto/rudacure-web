@@ -847,7 +847,7 @@ export default async function CROPage({
                   {s.tags.map((tag) => (
                     <span
                       key={tag}
-                      className="text-[11px] font-medium px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200"
+                      className="text-xs font-medium px-2 py-0.5 rounded-full bg-teal-50 text-teal-700 border border-teal-200"
                     >
                       {tag}
                     </span>
@@ -935,7 +935,7 @@ export default async function CROPage({
               {c.hematology.items.map((item) => (
                 <span
                   key={item}
-                  className="text-[11px] font-mono px-2.5 py-1 rounded-md bg-cyan-50 text-cyan-700 border border-cyan-200"
+                  className="text-xs font-mono px-2.5 py-1 rounded-md bg-cyan-50 text-cyan-700 border border-cyan-200"
                 >
                   {item}
                 </span>

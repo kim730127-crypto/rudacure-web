@@ -68,7 +68,7 @@ export function Footer({ locale = "ko" }: { locale?: Locale }) {
 
           {/* Company */}
           <div className="md:col-span-3">
-            <h2 className="mb-5 text-[0.6875rem] font-semibold uppercase tracking-[0.15em] text-slate-400">
+            <h2 className="mb-5 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">
               {locale === "ko" ? "회사" : "Company"}
             </h2>
             <ul className="space-y-3">
@@ -87,7 +87,7 @@ export function Footer({ locale = "ko" }: { locale?: Locale }) {
 
           {/* Social */}
           <div className="md:col-span-4">
-            <h2 className="mb-5 text-[0.6875rem] font-semibold uppercase tracking-[0.15em] text-slate-400">
+            <h2 className="mb-5 text-xs font-semibold uppercase tracking-[0.15em] text-slate-400">
               {locale === "ko" ? "소셜" : "Social"}
             </h2>
             <div className="flex gap-3">

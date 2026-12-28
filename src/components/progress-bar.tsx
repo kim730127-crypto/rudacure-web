@@ -35,26 +35,25 @@ export function ProgressBar({ progress, className = "", children, delay = 0 }: P
     return () => observer.disconnect();
   }, [progress, delay]);
 
-  // The observer watches an unclipped wrapper: Chrome applies an element's own
-  // clip-path when computing intersection, so a fully clipped target would
-  // never report as visible and the bar would never reveal.
+  // Only the colour fill is clipped. The label sits in its own layer on top, so
+  // a short bar never cuts the stage text. The observer watches the unclipped
+  // wrapper: Chrome applies an element's own clip-path when computing
+  // intersection, so a fully clipped target would never report as visible.
   return (
-    <div ref={ref} className="h-full w-full">
+    <div ref={ref} className="relative min-h-8 w-full">
       <div
-        className={className}
+        aria-hidden="true"
+        className={`absolute inset-0 ${className}`}
         style={{
           // Reveal by clipping a full-width element instead of animating
-          // `width`, so no layout runs per frame and the inner label keeps its
-          // natural shape.
-          width: "100%",
+          // `width`, so no layout runs per frame.
           clipPath: rtl
-            ? `inset(0 0 0 ${100 - width}% round 9999px)`
-            : `inset(0 ${100 - width}% 0 0 round 9999px)`,
+            ? `inset(0 0 0 ${100 - width}% round 16px)`
+            : `inset(0 ${100 - width}% 0 0 round 16px)`,
           transition: "clip-path 1.2s cubic-bezier(0.16, 1, 0.3, 1)",
         }}
-      >
-        {children}
-      </div>
+      />
+      <div className="relative flex min-h-8 items-center px-3 py-1">{children}</div>
     </div>
   );
 }

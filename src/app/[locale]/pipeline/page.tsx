@@ -1314,11 +1314,11 @@ export default async function PipelinePage({
                     <span className="text-sm font-mono font-semibold text-gray-700 w-20">
                       {p.name}
                     </span>
-                    <div className="flex-1 h-8 bg-gray-100 rounded-full overflow-hidden relative">
+                    <div className="relative min-w-0 flex-1 overflow-hidden rounded-2xl bg-gray-100">
                       <ProgressBar
                         progress={p.progress}
                         delay={i * 200}
-                        className={`h-full rounded-full flex items-center px-3 ${
+                        className={`${
                           p.color === "emerald"
                             ? "bg-teal-100"
                             : p.color === "blue"
@@ -1329,7 +1329,7 @@ export default async function PipelinePage({
                         }`}
                       >
                         <span
-                          className={`text-xs font-semibold whitespace-nowrap ${
+                          className={`text-xs font-semibold leading-snug ${
                             p.color === "emerald"
                               ? "text-teal-700"
                               : p.color === "blue"
@@ -1357,7 +1357,7 @@ export default async function PipelinePage({
               <div key={p.name} id={p.name.split(" ")[0]} className="liquid-glass p-8 scroll-mt-28">
                 <div className="flex flex-col md:flex-row md:items-start md:justify-between gap-6">
                   <div className="flex-1">
-                    <div className="flex items-center gap-3 mb-4">
+                    <div className="flex flex-wrap items-center gap-3 mb-4">
                       <span
                         className={`text-sm font-medium px-4 py-1.5 rounded-full ${
                           p.color === "emerald"

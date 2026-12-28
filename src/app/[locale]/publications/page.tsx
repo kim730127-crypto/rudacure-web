@@ -1663,7 +1663,7 @@ export default async function PublicationsPage({
                                   {countryName(fl)}
                                 </span>
                                 <span className="text-gray-500">|</span>
-                                <span className="text-gray-600 font-mono text-[11px]">
+                                <span className="text-gray-600 font-mono text-xs">
                                   {fl.number}
                                 </span>
                                 {fl.status === "granted" && (
@@ -1697,7 +1697,7 @@ export default async function PublicationsPage({
                                         d="M3 16.5v2.25A2.25 2.25 0 005.25 21h13.5A2.25 2.25 0 0021 18.75V16.5M16.5 12L12 16.5m0 0L7.5 12m4.5 4.5V3"
                                       />
                                     </svg>
-                                    <span className="text-[11px] font-medium">
+                                    <span className="text-xs font-medium">
                                       PDF
                                     </span>
                                   </DownloadLink>
@@ -1821,21 +1821,21 @@ export default async function PublicationsPage({
                                 {pp.type}
                               </span>
                             </div>
-                            <div className="flex-1">
+                            <div className="min-w-0 flex-1">
                               <h3 className="text-base font-semibold text-gray-900 leading-snug mb-2">
                                 {pp.title}
                               </h3>
                               <p className="text-sm text-gray-500 mb-1">
                                 {pp.authors}
                               </p>
-                              <div className="flex items-center gap-2 text-xs text-gray-500">
+                              <div className="flex flex-wrap items-center gap-2 text-xs text-gray-500">
                                 <span className="font-medium text-gray-600 italic">
                                   {pp.journal}
                                 </span>
                                 {paper.doi && (
                                   <>
                                     <span>·</span>
-                                    <span className="font-mono">
+                                    <span className="min-w-0 break-all font-mono">
                                       {paper.doi}
                                     </span>
                                   </>

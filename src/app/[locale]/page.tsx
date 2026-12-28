@@ -759,7 +759,7 @@ export default async function HomePage({
               {HERO_STATS.map((s, i) => (
                 <div
                   key={s.label}
-                  className={`border-b border-[var(--lab-line)] py-5 ${i % 2 === 0 ? "pe-4 border-e" : "ps-5"}`}
+                  className={`border-b border-[var(--lab-line)] px-5 py-5 ${i % 2 === 0 ? "border-e" : ""}`}
                 >
                   <dt className="num text-[2rem] font-semibold leading-none tracking-[-0.03em] text-[var(--lab-ink)] md:text-[2.5rem]">
                     {s.value}
